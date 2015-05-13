@@ -1,6 +1,4 @@
-# Serialization
-
-This library uses its built-in serializer in order to serialize / deserialize argument values, return values and exceptions. 
+This library features a built-in serializer in order to serialize / deserialize argument values, return values and exceptions being passed by the "remote" interface.
 
 ## Supported Types
 
