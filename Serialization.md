@@ -7,10 +7,11 @@ This library uses its built-in serializer in order to serialize / deserialize ar
 This serializer comes with built-in support for a lot of .NET framework types, including (but not limited to):
 
 * Collections
-  * List<>
   * Array
+  * List<>
   * HashSet<>
   * Stack<>
+  * Queue<>
   * Dictionary<,>
   * LinkedList<>
   * SortedSet<>
@@ -18,8 +19,16 @@ This serializer comes with built-in support for a lot of .NET framework types, i
   * SortedDictionary<,>
 * string, int, etc...
 * KeyValuePair<,>
+* Type
 * IPAddress
 * IPEndPoint
-* Type
+* TimeSpan
+* DateTime
+* DateTimeOffset
+* Guid
+* Nullable<>
+* ApplicationId
+* Uri
+* Any Enum
 
 If you think an important type is missing, feel free to open an issue about it.
